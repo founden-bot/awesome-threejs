@@ -174,6 +174,7 @@
 
 ## 3D modeling
 
+- [Almighty 3D](https://almighty.you/): Browser-based AI 3D model generator and local GLB/FBX inspection and conversion utilities (Mixamo-to-GLB, mesh stats, and Three.js orbit viewer starter).
 - [Blender](https://www.blender.org/): Free and powerful to create your own 3D assets. A lot of export file extensions
   are available.
 - [Houdini](https://www.sidefx.com/products/houdini/): To create procedural 3D assets. The free licence "Houdini
