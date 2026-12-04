@@ -174,6 +174,7 @@
 
 ## 3D modeling
 
+- [Almighty](https://almighty.you/tools): Free in-browser GLB/FBX/OBJ/STL/USDZ/VRM converter, Draco compressor, Mixamo combiner, and AI text/photo-to-3D Studio with an MIT Three.js Orbit starter (`almighty-orbit-threejs`).
 - [Blender](https://www.blender.org/): Free and powerful to create your own 3D assets. A lot of export file extensions
   are available.
 - [Houdini](https://www.sidefx.com/products/houdini/): To create procedural 3D assets. The free licence "Houdini
